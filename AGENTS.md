@@ -1,5 +1,7 @@
 # AGENTS.md
 
+Перед работой прочитай [Правила Git](GIT.md).
+
 ## Purpose
 - This repository contains a .NET directory service for organizational reference data: departments, positions, and locations.
 - The codebase is structured as a layered backend under `backend/DirectoryService`.
