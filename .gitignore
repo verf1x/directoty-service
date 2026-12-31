@@ -559,3 +559,29 @@ _ReSharper*/
 
 # powershell scripts
 *.ps1
+
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.key
+*.pem
+*.p12
+id_rsa
+id_ed25519
+.cache/
+.venv/
+*.psd
+*.psb
+*.blend
+*.blend[0-9]
+*.flp
+*.aep
+*.prproj
+*.kra
+*.xcf
+*.raw
+*.mov
+*.mkv
+*.7z
+*.zip
